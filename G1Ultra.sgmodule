@@ -7,7 +7,7 @@
 AND,((PROTOCOL,UDP),(DEST-PORT,443)),REJECT-NO-DROP
 
 [Script]
-g1 = type=http-response,pattern=^https:\/\/one\.google\.com\/,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/521ox/shadowrocket-google-one/71f4aea5fd018a2b58e99bd07b96c6a9bc9eee32/g1.js
+g1 = type=http-response,pattern=^https:\/\/one\.google\.com\/,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/521ox/shadowrocket-google-one/5ee63a457983ae99300525cdff4195c77367f0f3/g1.js
 
 [MITM]
 hostname = %APPEND% one.google.com, payments.google.com, play.googleapis.com
